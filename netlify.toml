@@ -1,0 +1,3 @@
+[build]
+  command = "curl -L --fail -o site.zip https://github.com/remas-oman/remas-oman/releases/download/v1/remas-render-site.zip && unzip -o site.zip -d public"
+  publish = "public"
